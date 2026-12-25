@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сайт за 10 шагов — инструкция по GitHub Pages для начинающих</title>
+  <meta name="description" content="Понятная инструкция для детей и начинающих: как опубликовать сайт на GitHub Pages с нуля. 10 шагов и 16 скриншотов на русском языке.">
+  <meta name="theme-color" content="#0b1533">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Сайт за 10 шагов — GitHub Pages для начинающих">
+  <meta property="og:description" content="Пошаговый маршрут: от регистрации на GitHub до ссылки на твой сайт. 10 шагов и скриншоты на русском.">
+  <meta property="og:url" content="https://kostinp.github.io/github-pages-guide/">
+  <meta property="og:image" content="https://kostinp.github.io/github-pages-guide/screenshots/step-10a-live.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#route">Перейти к шагам</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="Сайт за 10 шагов — наверх">
+      <span class="brand-mark" aria-hidden="true">10</span>
+      <span class="brand-text">Сайт за 10 шагов<small>GitHub Pages для начинающих</small></span>
+    </a>
+    <nav class="nav" aria-label="Навигация">
+      <a href="#route">Маршрут</a>
+    </nav>
+    <div class="progress-chip" id="progressChip" title="Твой прогресс по шагам">
+      <span class="ring" aria-hidden="true">
+        <svg viewBox="0 0 34 34"><circle class="track" cx="17" cy="17" r="13"/><circle class="bar" id="ringBar" cx="17" cy="17" r="13"/></svg>
+        <b id="ringText">0/10</b>
+      </span>
+      <span class="pc-label" id="progressLabel">Пройдено 0 из 10</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ================= ROUTE ================= -->
+  <section class="section route-only" id="route" aria-labelledby="routeTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Маршрут</div>
+        <h2 id="routeTitle">10 шагов до твоего сайта</h2>
+        <p class="sec-sub">Проходи шаги по порядку. Когда закончишь шаг, нажимай «Шаг готов» — прогресс сохранится в этом браузере.</p>
+      </div>
+
+      <div class="route-layout">
+        <aside class="route-side" aria-label="Навигация по шагам">
+          <div class="side-top"><b>Мой маршрут</b><span class="side-pct" id="sidePct">0%</span></div>
+          <div class="side-bar" id="sideBar"><i></i></div>
+          <div class="route-list" id="routeList">
+            <a class="route-link" href="#step-1" data-route="1"><span class="route-dot"><span>1</span><svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="route-name">Регистрация</span><svg class="rcheck" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="route-link" href="#step-2" data-route="2"><span class="route-dot"><span>2</span><svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="route-name">Новый репозиторий</span><svg class="rcheck" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="route-link" href="#step-3" data-route="3"><span class="route-dot"><span>3</span><svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="route-name">Название сайта</span><svg class="rcheck" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="route-link" href="#step-4" data-route="4"><span class="route-dot"><span>4</span><svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="route-name">Add README и создание</span><svg class="rcheck" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="route-link" href="#step-5" data-route="5"><span class="route-dot"><span>5</span><svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="route-name">Загрузка файлов</span><svg class="rcheck" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="route-link" href="#step-6" data-route="6"><span class="route-dot"><span>6</span><svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="route-name">Удаление README.md</span><svg class="rcheck" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="route-link" href="#step-7" data-route="7"><span class="route-dot"><span>7</span><svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="route-name">Настройки → Pages</span><svg class="rcheck" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="route-link" href="#step-8" data-route="8"><span class="route-dot"><span>8</span><svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="route-name">Ветка main и сохранение</span><svg class="rcheck" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="route-link" href="#step-9" data-route="9"><span class="route-dot"><span>9</span><svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="route-name">Подождать 1–3 минуты</span><svg class="rcheck" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="route-link" href="#step-10" data-route="10"><span class="route-dot"><span>10</span><svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="route-name">Ссылка на сайт</span><svg class="rcheck" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <button class="side-reset" id="resetProgress" type="button">Сбросить прогресс</button>
+        </aside>
+
+        <div class="steps">
+
+          <!-- ===== STEP 1 ===== -->
+          <article class="step" id="step-1" data-step="1">
+            <div class="step-head">
+              <div class="step-num" aria-hidden="true">01</div>
+              <div class="step-title-wrap">
+                <div class="step-meta">Шаг 1 <span class="time">≈ 5 минут</span></div>
+                <h2>Зарегистрируйся на GitHub</h2>
+                <p class="step-lead">GitHub — это сайт, где хранятся твои файлы и проекты. Аккаунт нужен, чтобы создать репозиторий и включить GitHub Pages.</p>
+              </div>
+              <label class="done-toggle"><input type="checkbox" data-done="1"><span class="box"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Шаг готов</span></label>
+            </div>
+            <div class="step-body">
+              <figure class="shot">
+                <button class="shot-btn" type="button" data-full="screenshots/step-01-signup.png" data-caption="Шаг 1. Регистрация на GitHub: выбери имя пользователя, укажи почту и пароль, нажми «Создать аккаунт».">
+                  <img src="screenshots/step-01-signup.png" alt="Форма регистрации на GitHub на русском языке: поля «Электронная почта», «Пароль», «Имя пользователя» со значением masha и кнопка «Создать аккаунт». Стрелками отмечены три действия." width="1600" height="1000" fetchpriority="high">
+                  <span class="zoom-hint"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5 14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Увеличить</span>
+                </button>
+                <figcaption><b>Скриншот 1.</b><span> Форма регистрации. Выбери имя пользователя, укажи почту и пароль, затем нажми «Создать аккаунт».</span></figcaption>
+              </figure>
+              <ol class="steps-list">
+                <li>Открой <a href="https://github.com" target="_blank" rel="noopener">github.com</a> и нажми <strong>«Зарегистрироваться»</strong> <span class="en">(Sign up)</span>. Если аккаунт уже есть — нажми «Войти» <span class="en">(Sign in)</span> и переходи сразу к шагу 2.</li>
+                <li>Придумай <strong>имя пользователя латиницей</strong>: например, <code>masha</code> или <code>masha-codes</code>. Оно станет частью адреса сайта: <code>masha.github.io</code>. Лучше выбрать имя, похожее на название будущего сайта.</li>
+                <li>Укажи почту и придумай надёжный пароль. Запиши пароль в надёжное место, чтобы не потерять.</li>
+                <li>Нажми <strong>«Создать аккаунт»</strong> <span class="en">(Create account)</span>, затем открой письмо от GitHub и подтверди почту.</li>
+              </ol>
+              <div class="callout tip">
+                <span class="ci" aria-hidden="true">💡</span>
+                <div><span class="ct">Почему имя аккаунта важно?</span>
+                <p>Адрес бесплатного сайта на GitHub Pages состоит из имени аккаунта и названия репозитория: <code>https://имя.github.io/название-репозитория/</code>. В имени пользователя можно использовать латинские буквы, цифры и дефис.</p></div>
+              </div>
+              <div class="callout warn">
+                <span class="ci" aria-hidden="true">⚠️</span>
+                <div><span class="ct">Если тебе меньше 13 лет</span>
+                <p>Попроси родителей или учителя помочь с регистрацией: по правилам GitHub аккаунт можно создать с 13 лет (в некоторых странах — с большего возраста).</p></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== STEP 2 ===== -->
+          <article class="step" id="step-2" data-step="2">
+            <div class="step-head">
+              <div class="step-num" aria-hidden="true">02</div>
+              <div class="step-title-wrap">
+                <div class="step-meta">Шаг 2 <span class="time">≈ 1 минута</span></div>
+                <h2>Создай новый репозиторий</h2>
+                <p class="step-lead">Репозиторий — это папка проекта на GitHub. Внутри будут лежать файлы твоего сайта.</p>
+              </div>
+              <label class="done-toggle"><input type="checkbox" data-done="2"><span class="box"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Шаг готов</span></label>
+            </div>
+            <div class="step-body">
+              <figure class="shot">
+                <button class="shot-btn" type="button" data-full="screenshots/step-02-new-repo.png" data-caption="Шаг 2. Нажми «+» в правом верхнем углу и выбери «Новый репозиторий».">
+                  <img src="screenshots/step-02-new-repo.png" alt="Главная страница GitHub: в правом верхнем углу нажата кнопка «+», в открывшемся меню подсвечен пункт «Новый репозиторий»." width="1600" height="1000" loading="lazy">
+                  <span class="zoom-hint"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5 14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Увеличить</span>
+                </button>
+                <figcaption><b>Скриншот 2.</b><span> Кнопка «+» в правом верхнем углу и пункт «Новый репозиторий» в выпадающем меню.</span></figcaption>
+              </figure>
+              <ol class="steps-list">
+                <li>Войди в GitHub. В правом верхнем углу нажми на кнопку <strong>«+»</strong>.</li>
+                <li>В выпавшем меню выбери <strong>«Новый репозиторий»</strong> <span class="en">(New repository)</span>.</li>
+              </ol>
+              <div class="callout tip">
+                <span class="ci" aria-hidden="true">💡</span>
+                <div><span class="ct">Не нашёл плюс?</span>
+                <p>Открой форму создания репозитория напрямую: <code>github.com/new</code>.</p></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== STEP 3 ===== -->
+          <article class="step" id="step-3" data-step="3">
+            <div class="step-head">
+              <div class="step-num" aria-hidden="true">03</div>
+              <div class="step-title-wrap">
+                <div class="step-meta">Шаг 3 <span class="time">≈ 2 минуты</span></div>
+                <h2>Введи название сайта</h2>
+                <p class="step-lead">Название репозитория станет последней частью адреса сайта.</p>
+              </div>
+              <label class="done-toggle"><input type="checkbox" data-done="3"><span class="box"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Шаг готов</span></label>
+            </div>
+            <div class="step-body">
+              <figure class="shot">
+                <button class="shot-btn" type="button" data-full="screenshots/step-03-repo-name.png" data-caption="Шаг 3. В поле «Имя репозитория» введено portfolio, выбран публичный репозиторий.">
+                  <img src="screenshots/step-03-repo-name.png" alt="Форма создания репозитория: в поле «Имя репозитория» написано portfolio, выбран пункт «Публичный», внизу показан будущий адрес сайта." width="1600" height="1000" loading="lazy">
+                  <span class="zoom-hint"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5 14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Увеличить</span>
+                </button>
+                <figcaption><b>Скриншот 3.</b><span> Впиши название сайта в поле «Имя репозитория» и оставь выбранным пункт «Публичный».</span></figcaption>
+              </figure>
+              <ol class="steps-list">
+                <li>В поле <strong>«Имя репозитория»</strong> <span class="en">(Repository name)</span> впиши название строчными латинскими буквами. Например, <code>portfolio</code>. Можно использовать буквы, цифры, дефис, точку и подчёркивание, а вот пробелы не подойдут.</li>
+                <li>Оставь включённым пункт <strong>«Публичный»</strong> <span class="en">(Public)</span>. Бесплатный GitHub Pages работает только с публичными репозиториями: код и сайт сможет увидеть любой человек. Поэтому не клади туда пароли и личные данные.</li>
+                <li>Поле «Описание» можно не заполнять — оно необязательное.</li>
+              </ol>
+              <div class="callout info">
+                <span class="ci" aria-hidden="true">🔗</span>
+                <div><span class="ct">Запомни будущий адрес</span>
+                <p>Он складывается из имени аккаунта и названия репозитория: <code>https://masha.github.io/portfolio/</code>. Пока сайт не опубликован, ссылка работать не будет — это нормально.</p></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== STEP 4 ===== -->
+          <article class="step" id="step-4" data-step="4">
+            <div class="step-head">
+              <div class="step-num" aria-hidden="true">04</div>
+              <div class="step-title-wrap">
+                <div class="step-meta">Шаг 4 <span class="time">≈ 1 минута</span></div>
+                <h2>Включи «Add README» и создай репозиторий</h2>
+                <p class="step-lead">Осталась пара кликов — и папка проекта на GitHub готова.</p>
+              </div>
+              <label class="done-toggle"><input type="checkbox" data-done="4"><span class="box"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Шаг готов</span></label>
+            </div>
+            <div class="step-body">
+              <figure class="shot">
+                <button class="shot-btn" type="button" data-full="screenshots/step-04-add-readme.png" data-caption="Шаг 4. Включи переключатель «Добавить README» и нажми зелёную кнопку «Создать репозиторий».">
+                  <img src="screenshots/step-04-add-readme.png" alt="Раздел «Инициализировать этот репозиторий»: переключатель «Добавить README» включён и стал зелёным, остальные настройки не тронуты, внизу зелёная кнопка «Создать репозиторий»." width="1600" height="1000" loading="lazy">
+                  <span class="zoom-hint"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5 14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Увеличить</span>
+                </button>
+                <figcaption><b>Скриншот 4.</b><span> Включи переключатель «Добавить README» (он станет зелёным) и нажми «Создать репозиторий». Остальные настройки не меняй.</span></figcaption>
+              </figure>
+              <ol class="steps-list">
+                <li>Пролистай страницу вниз до раздела <strong>«Инициализировать этот репозиторий»</strong> <span class="en">(Initialize this repository)</span>.</li>
+                <li>Переведи переключатель <strong>«Добавить README»</strong> <span class="en">(Add README)</span> в положение «Включено» — он станет зелёным. В некоторых версиях GitHub вместо переключателя встречается галочка — тогда просто поставь её. Остальные настройки не трогай: <code>.gitignore</code> и лицензия нам не нужны.</li>
+                <li>Нажми зелёную кнопку <strong>«Создать репозиторий»</strong> <span class="en">(Create repository)</span>. GitHub создаст репозиторий и сразу откроет его страницу.</li>
+              </ol>
+              <div class="callout info">
+                <span class="ci" aria-hidden="true">📄</span>
+                <div><span class="ct">Зачем README, если мы его удалим?</span>
+                <p>GitHub создаст файл <code>README.md</code> только потому, что мы включили этот переключатель. На шаге 6 мы его удалим, чтобы главной страницей сайта стал именно <code>index.html</code>.</p></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== STEP 5 ===== -->
+          <article class="step" id="step-5" data-step="5">
+            <div class="step-head">
+              <div class="step-num" aria-hidden="true">05</div>
+              <div class="step-title-wrap">
+                <div class="step-meta">Шаг 5 <span class="time">≈ 3–5 минут</span></div>
+                <h2>Загрузи файлы сайта</h2>
+                <p class="step-lead">Теперь положим файлы сайта в репозиторий. В примере это главный файл <code>index.html</code> и папка <code>screenshots</code> с картинками. Если у твоего сайта есть другие папки со стилями или картинками — загружай их так же, целиком.</p>
+              </div>
+              <label class="done-toggle"><input type="checkbox" data-done="5"><span class="box"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Шаг готов</span></label>
+            </div>
+            <div class="step-body">
+              <div class="callout warn">
+                <span class="ci" aria-hidden="true">⚠️</span>
+                <div><span class="ct">Самое важное: нажимай «Зафиксировать изменения»</span>
+                <p>После каждой загрузки нужно нажать <strong>«Зафиксировать изменения»</strong> <span class="en">(Commit changes)</span> — это сохранение файлов в репозитории. Без него файлы не появятся на GitHub! <strong>Коммит</strong> — это как кнопка «Сохранить» для репозитория.</p></div>
+              </div>
+
+              <div class="substep">
+                <h3><span class="sub-badge">5а</span> Открой загрузку файлов</h3>
+                <figure class="shot">
+                  <button class="shot-btn" type="button" data-full="screenshots/step-05a-add-file.png" data-caption="Шаг 5а. Нажми «Добавить файл» над списком файлов и выбери «Загрузить файлы».">
+                    <img src="screenshots/step-05a-add-file.png" alt="Страница репозитория: над списком файлов нажата кнопка «Добавить файл», в меню подсвечен пункт «Загрузить файлы»." width="1600" height="1000" loading="lazy">
+                    <span class="zoom-hint"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5 14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Увеличить</span>
+                  </button>
+                  <figcaption><b>Скриншот 5а.</b><span> Кнопка «Добавить файл» <span class="en">(Add file)</span> и пункт «Загрузить файлы» <span class="en">(Upload files)</span>.</span></figcaption>
+                </figure>
+                <ol class="steps-list">
+                  <li>На странице репозитория, над списком файлов, нажми <strong>«Добавить файл»</strong> <span class="en">(Add file)</span>.</li>
+                  <li>В меню выбери <strong>«Загрузить файлы»</strong> <span class="en">(Upload files)</span>.</li>
+                </ol>
+              </div>
+
+              <div class="substep">
+                <h3><span class="sub-badge">5б</span> Загрузи файл index.html</h3>
+                <figure class="shot">
+                  <button class="shot-btn" type="button" data-full="screenshots/step-05b-upload-index.png" data-caption="Шаг 5б. Перетащи index.html в пунктирную рамку и нажми «Зафиксировать изменения».">
+                    <img src="screenshots/step-05b-upload-index.png" alt="Страница загрузки файлов: в пунктирную рамку добавлен файл index.html со статусом «Готово», внизу зелёная кнопка «Зафиксировать изменения»." width="1600" height="1000" loading="lazy">
+                    <span class="zoom-hint"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5 14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Увеличить</span>
+                  </button>
+                  <figcaption><b>Скриншот 5б.</b><span> Файл <code>index.html</code> добавлен в рамку загрузки. Теперь нажми «Зафиксировать изменения».</span></figcaption>
+                </figure>
+                <ol class="steps-list">
+                  <li>Перетащи файл <code>index.html</code> из папки с сайтом в пунктирную рамку. Или нажми <strong>«выберите файлы»</strong> <span class="en">(choose your files)</span> и выбери <code>index.html</code>.</li>
+                  <li>Убедись, что файл появился в списке под рамкой и у него зелёная отметка «Готово».</li>
+                  <li>Нажми зелёную кнопку <strong>«Зафиксировать изменения»</strong> <span class="en">(Commit changes)</span> внизу.</li>
+                </ol>
+              </div>
+
+              <div class="substep">
+                <h3><span class="sub-badge">5в</span> Проверь сообщение коммита и сохрани файл</h3>
+                <figure class="shot">
+                  <button class="shot-btn" type="button" data-full="screenshots/step-05c-commit.png" data-caption="Шаг 5в. Под списком файлов проверь сообщение коммита и выбранную ветку main, затем нажми зелёную кнопку «Зафиксировать изменения».">
+                    <img src="screenshots/step-05c-commit.png" alt="Блок сохранения под списком файлов: поле «Сообщение коммита» заполнено текстом Add files via upload, выбран вариант «Зафиксировать непосредственно в ветке main», внизу зелёная кнопка «Зафиксировать изменения»." width="1600" height="1000" loading="lazy">
+                    <span class="zoom-hint"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5 14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Увеличить</span>
+                  </button>
+                  <figcaption><b>Скриншот 5в.</b><span> Блок сохранения под списком файлов. Сообщение коммита можно не менять — нажми зелёную кнопку «Зафиксировать изменения».</span></figcaption>
+                </figure>
+                <ol class="steps-list">
+                  <li>Под списком файлов появится блок сохранения. Поле <strong>«Сообщение коммита»</strong> можно не трогать: GitHub уже написал «Add files via upload».</li>
+                  <li>Убедись, что выбрано <strong>«Зафиксировать непосредственно в ветке <code>main</code>»</strong>, а не создание новой ветки.</li>
+                  <li>Нажми зелёную кнопку <strong>«Зафиксировать изменения»</strong> <span class="en">(Commit changes)</span>. Готово: <code>index.html</code> появился в репозитории.</li>
+                </ol>
+                <div class="callout tip">
+                  <span class="ci" aria-hidden="true">💡</span>
+                  <div><span class="ct">Если открылось отдельное окно</span>
+                  <p>В некоторых версиях GitHub блок сохранения открывается в отдельном окне «Зафиксировать изменения». Действуй так же: сообщение можно не менять, выбери ветку <code>main</code> и нажми зелёную кнопку.</p></div>
+                </div>
+              </div>
+
+              <div class="substep">
+                <h3><span class="sub-badge">5г</span> Загрузи папку screenshots</h3>
+                <figure class="shot">
+                  <button class="shot-btn" type="button" data-full="screenshots/step-05d-upload-folder.png" data-caption="Шаг 5г. Перетащи папку screenshots целиком и снова нажми «Зафиксировать изменения».">
+                    <img src="screenshots/step-05d-upload-folder.png" alt="Страница загрузки файлов: в рамку добавлена папка screenshots с картинками внутри, внизу кнопка «Зафиксировать изменения»." width="1600" height="1000" loading="lazy">
+                    <span class="zoom-hint"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5 14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Увеличить</span>
+                  </button>
+                  <figcaption><b>Скриншот 5г.</b><span> Папку <code>screenshots</code> перетаскивай целиком, чтобы картинки оказались внутри неё. Затем снова нажми «Зафиксировать изменения».</span></figcaption>
+                </figure>
+                <ol class="steps-list">
+                  <li>Снова нажми <strong>«Добавить файл»</strong> <span class="en">(Add file)</span> → <strong>«Загрузить файлы»</strong> <span class="en">(Upload files)</span>.</li>
+                  <li>Перетащи в рамку <strong>папку <code>screenshots</code> целиком</strong>. Важно перетащить именно папку, а не отдельные картинки: тогда внутри репозитория сохранится путь <code>screenshots/имя-файла.png</code>, и картинки откроются на сайте. Если выбрать картинки по одной через «выберите файлы», они окажутся в корне репозитория, и пути в <code>index.html</code> придётся менять.</li>
+                  <li>Нажми <strong>«Зафиксировать изменения»</strong> <span class="en">(Commit changes)</span> под списком файлов — так папка сохранится в репозитории.</li>
+                </ol>
+              </div>
+
+              <div class="callout tip">
+                <span class="ci" aria-hidden="true">✅</span>
+                <div><span class="ct">Проверь себя</span>
+                <p>После загрузки на странице репозитория должны быть видны <code>README.md</code>, <code>index.html</code> и папка <code>screenshots</code>. Если у сайта есть другие файлы или папки, повтори шаг 5 для них. Если твой сайт — один файл <code>index.html</code> без картинок, подшаг 5г можно пропустить.</p></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== STEP 6 ===== -->
+          <article class="step" id="step-6" data-step="6">
+            <div class="step-head">
+              <div class="step-num" aria-hidden="true">06</div>
+              <div class="step-title-wrap">
+                <div class="step-meta">Шаг 6 <span class="time">≈ 1 минута</span></div>
+                <h2>Удали файл README.md</h2>
+                <p class="step-lead">GitHub создал <code>README.md</code> на шаге 4. Он нам больше не нужен: главной страницей сайта должен стать <code>index.html</code>.</p>
+              </div>
+              <label class="done-toggle"><input type="checkbox" data-done="6"><span class="box"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Шаг готов</span></label>
+            </div>
+            <div class="step-body">
+              <div class="substep">
+                <h3><span class="sub-badge">6а</span> Открой меню файла README.md</h3>
+                <figure class="shot">
+                  <button class="shot-btn" type="button" data-full="screenshots/step-06a-delete-menu.png" data-caption="Шаг 6а. Нажми три точки в строке README.md и выбери «Удалить файл».">
+                    <img src="screenshots/step-06a-delete-menu.png" alt="Список файлов репозитория: в строке README.md нажаты три точки, в открывшемся меню подсвечен красный пункт «Удалить файл»." width="1600" height="1000" loading="lazy">
+                    <span class="zoom-hint"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5 14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Увеличить</span>
+                  </button>
+                  <figcaption><b>Скриншот 6а.</b><span> Три точки <strong>⋮</strong> справа от строки <code>README.md</code> и пункт «Удалить файл» <span class="en">(Delete file)</span>.</span></figcaption>
+                </figure>
+                <ol class="steps-list">
+                  <li>На странице репозитория найди в списке файлов строку <code>README.md</code>.</li>
+                  <li>Справа от неё нажми на кнопку с тремя точками <strong>⋮</strong>. Если точки не видны, наведи курсор на строку файла. Можно также открыть <code>README.md</code> и нажать три точки в правом верхнем углу.</li>
+                  <li>В меню выбери <strong>«Удалить файл»</strong> <span class="en">(Delete file)</span> — этот пункт красного цвета.</li>
+                </ol>
+              </div>
+
+              <div class="substep">
+                <h3><span class="sub-badge">6б</span> Подтверди удаление</h3>
+                <figure class="shot">
+                  <button class="shot-btn" type="button" data-full="screenshots/step-06b-delete-confirm.png" data-caption="Шаг 6б. В окне «Удалить файл README.md» нажми зелёную кнопку «Зафиксировать изменения».">
+                    <img src="screenshots/step-06b-delete-confirm.png" alt="Окно «Удалить файл README.md»: сообщение коммита Delete README.md, выбран вариант «Зафиксировать непосредственно в ветке main», внизу кнопки «Отмена» и зелёная «Зафиксировать изменения»." width="1600" height="1000" loading="lazy">
+                    <span class="zoom-hint"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5 14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Увеличить</span>
+                  </button>
+                  <figcaption><b>Скриншот 6б.</b><span> Сообщение коммита можно не менять. Убедись, что выбрана ветка <code>main</code>, и нажми зелёную кнопку «Зафиксировать изменения».</span></figcaption>
+                </figure>
+                <ol class="steps-list">
+                  <li>GitHub откроет окно <strong>«Удалить файл README.md»</strong>.</li>
+                  <li>Сообщение коммита можно не менять: GitHub уже написал «Delete README.md».</li>
+                  <li>Убедись, что выбрано «Зафиксировать непосредственно в ветке <code>main</code>», и нажми зелёную кнопку <strong>«Зафиксировать изменения»</strong> <span class="en">(Commit changes)</span>. README удалён.</li>
+                </ol>
+              </div>
+
+              <div class="callout note">
+                <span class="ci" aria-hidden="true">🩹</span>
+                <div><span class="ct">Не переживай, если что-то пошло не так</span>
+                <p>Случайно удалённый файл можно восстановить через историю коммитов. Но лучше сразу проверь: <code>README.md</code> исчез, а <code>index.html</code> и папка <code>screenshots</code> остались на месте.</p></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== STEP 7 ===== -->
+          <article class="step" id="step-7" data-step="7">
+            <div class="step-head">
+              <div class="step-num" aria-hidden="true">07</div>
+              <div class="step-title-wrap">
+                <div class="step-meta">Шаг 7 <span class="time">≈ 1 минута</span></div>
+                <h2>Открой настройки → Pages</h2>
+                <p class="step-lead">Теперь включим GitHub Pages — сервис, который превращает файлы репозитория в настоящий сайт.</p>
+              </div>
+              <label class="done-toggle"><input type="checkbox" data-done="7"><span class="box"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Шаг готов</span></label>
+            </div>
+            <div class="step-body">
+              <div class="substep">
+                <h3><span class="sub-badge">7а</span> Открой «Настройки» репозитория</h3>
+                <figure class="shot">
+                  <button class="shot-btn" type="button" data-full="screenshots/step-07a-settings-tab.png" data-caption="Шаг 7а. Нажми «Настройки» (Settings) — крайнюю правую вкладку вверху репозитория.">
+                    <img src="screenshots/step-07a-settings-tab.png" alt="Страница репозитория с файлами index.html и screenshots: в верхнем меню вкладок подсвечена вкладка «Настройки»." width="1600" height="1000" loading="lazy">
+                    <span class="zoom-hint"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5 14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Увеличить</span>
+                  </button>
+                  <figcaption><b>Скриншот 7а.</b><span> Вкладка «Настройки» <span class="en">(Settings)</span> — крайняя справа в верхнем меню репозитория.</span></figcaption>
+                </figure>
+                <ol class="steps-list">
+                  <li>На странице репозитория найди вкладку <strong>«Настройки»</strong> <span class="en">(Settings)</span> — она крайняя справа в верхнем меню репозитория, со значком шестерёнки. Если вкладок не видно, нажми на значок «…», чтобы открыть скрытые пункты.</li>
+                </ol>
+              </div>
+
+              <div class="substep">
+                <h3><span class="sub-badge">7б</span> Выбери раздел «Страницы»</h3>
+                <figure class="shot">
+                  <button class="shot-btn" type="button" data-full="screenshots/step-07b-pages-menu.png" data-caption="Шаг 7б. В настройках репозитория слева открой раздел «Страницы» (Pages).">
+                    <img src="screenshots/step-07b-pages-menu.png" alt="Настройки репозитория: в левом меню в группе «Код и автоматизация» подсвечен раздел «Страницы», справа открыта страница GitHub Pages." width="1600" height="1000" loading="lazy">
+                    <span class="zoom-hint"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5 14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Увеличить</span>
+                  </button>
+                  <figcaption><b>Скриншот 7б.</b><span> Раздел «Страницы» <span class="en">(Pages)</span> в левом меню настроек.</span></figcaption>
+                </figure>
+                <ol class="steps-list">
+                  <li>В настройках слева открой раздел <strong>«Страницы»</strong> <span class="en">(Pages)</span> в группе «Код и автоматизация».</li>
+                  <li>Справа откроется страница «GitHub Pages». На ней нам понадобится раздел «Сборка и развёртывание» <span class="en">(Build and deployment)</span> — он на следующем шаге.</li>
+                </ol>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== STEP 8 ===== -->
+          <article class="step" id="step-8" data-step="8">
+            <div class="step-head">
+              <div class="step-num" aria-hidden="true">08</div>
+              <div class="step-title-wrap">
+                <div class="step-meta">Шаг 8 <span class="time">≈ 1 минута</span></div>
+                <h2>Выбери ветку main и сохрани</h2>
+                <p class="step-lead">Осталось указать, откуда брать файлы сайта. Это ветка <code>main</code> — основная ветка твоего репозитория.</p>
+              </div>
+              <label class="done-toggle"><input type="checkbox" data-done="8"><span class="box"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Шаг готов</span></label>
+            </div>
+            <div class="step-body">
+              <div class="substep">
+                <h3><span class="sub-badge">8а</span> Выбери main вместо «Не выбрано»</h3>
+                <figure class="shot">
+                  <button class="shot-btn" type="button" data-full="screenshots/step-08a-branch.png" data-caption="Шаг 8а. Нажми на список «Ветка» и выбери main.">
+                    <img src="screenshots/step-08a-branch.png" alt="Страница GitHub Pages, блок «Сборка и развёртывание»: раскрыт список «Ветка» со значением «Не выбрано», подсвечен пункт main." width="1600" height="1000" loading="lazy">
+                    <span class="zoom-hint"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5 14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Увеличить</span>
+                  </button>
+                  <figcaption><b>Скриншот 8а.</b><span> В строке «Ветка» <span class="en">(Branch)</span> нажми на список «Не выбрано» и выбери <code>main</code>.</span></figcaption>
+                </figure>
+                <ol class="steps-list">
+                  <li>В разделе «Сборка и развёртывание» <span class="en">(Build and deployment)</span> проверь поле «Источник» <span class="en">(Source)</span>. Там должно быть выбрано «Развёртывание из ветки» <span class="en">(Deploy from a branch)</span>. Если стоит «GitHub Actions», нажми на поле и выбери «Развёртывание из ветки».</li>
+                  <li>В строке <strong>«Ветка»</strong> <span class="en">(Branch)</span> нажми на список, где написано <strong>«Не выбрано»</strong> <span class="en">(None)</span>.</li>
+                  <li>Выбери <strong><code>main</code></strong>. Поле с папкой оставь <code>/ (корень)</code> <span class="en">(/(root))</span>.</li>
+                </ol>
+              </div>
+
+              <div class="substep">
+                <h3><span class="sub-badge">8б</span> Нажми «Сохранить»</h3>
+                <figure class="shot">
+                  <button class="shot-btn" type="button" data-full="screenshots/step-08b-save.png" data-caption="Шаг 8б. Ветка main выбрана — нажми зелёную кнопку «Сохранить».">
+                    <img src="screenshots/step-08b-save.png" alt="Страница GitHub Pages: в поле «Ветка» выбрано main, папка «/ (корень)», рядом подсвечена зелёная кнопка «Сохранить»." width="1600" height="1000" loading="lazy">
+                    <span class="zoom-hint"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5 14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Увеличить</span>
+                  </button>
+                  <figcaption><b>Скриншот 8б.</b><span> Когда в поле «Ветка» выбрано <code>main</code>, нажми зелёную кнопку «Сохранить» <span class="en">(Save)</span>.</span></figcaption>
+                </figure>
+                <ol class="steps-list">
+                  <li>Нажми зелёную кнопку <strong>«Сохранить»</strong> <span class="en">(Save)</span> рядом с полями ветки и папки. Если кнопка серая, проверь, что в поле «Ветка» точно выбрано <code>main</code>.</li>
+                  <li>Ссылки на сайте пока нет — это нормально. Она появится вверху страницы Pages через некоторое время, обычно через 1–3 минуты.</li>
+                </ol>
+              </div>
+
+              <div class="callout tip">
+                <span class="ci" aria-hidden="true">💡</span>
+                <div><span class="ct">Почему именно main?</span>
+                <p><code>main</code> — главная ветка репозитория, в которую мы загружали файлы. GitHub Pages будет брать <code>index.html</code> из её корня.</p></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== STEP 9 ===== -->
+          <article class="step" id="step-9" data-step="9">
+            <div class="step-head">
+              <div class="step-num" aria-hidden="true">09</div>
+              <div class="step-title-wrap">
+                <div class="step-meta">Шаг 9 <span class="time">≈ 1–3 минуты ожидания</span></div>
+                <h2>Подожди 1–3 минуты</h2>
+                <p class="step-lead">После нажатия «Сохранить» страница настроек почти не изменится. GitHub не пишет здесь «Сайт создаётся» — сборка идёт в фоне, и ссылка появится вверху чуть позже.</p>
+              </div>
+              <label class="done-toggle"><input type="checkbox" data-done="9"><span class="box"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Шаг готов</span></label>
+            </div>
+            <div class="step-body">
+              <figure class="shot">
+                <button class="shot-btn" type="button" data-full="screenshots/step-09-wait.png" data-caption="Шаг 9. После сохранения подожди 1–3 минуты и обнови страницу — в настройках пока ничего не меняется.">
+                  <img src="screenshots/step-09-wait.png" alt="Страница GitHub Pages после сохранения: выбрана ветка main, кнопка «Сохранить» стала неактивной. Слева вверху в браузере синим подсвечена кнопка обновления страницы." width="1600" height="1000" loading="lazy">
+                  <span class="zoom-hint"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5 14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Увеличить</span>
+                </button>
+                <figcaption><b>Скриншот 9.</b><span> Сразу после сохранения страница выглядит почти как прежде. Подожди 1–3 минуты и обнови её — вверху появится ссылка на сайт.</span></figcaption>
+              </figure>
+              <ol class="steps-list">
+                <li><strong>Подожди 1–3 минуты.</strong> Можно пока проверить, что в репозитории лежат <code>index.html</code> и папка <code>screenshots</code>, или просто сделать перерыв.</li>
+                <li>Нажми кнопку <strong>«Обновить»</strong> в браузере — круговая стрелка слева от адресной строки. На Mac это ещё и <code>⌘ R</code>, на Windows — <code>F5</code> или <code>Ctrl + R</code>.</li>
+                <li>Если вверху страницы Pages всё ещё нет ссылки на сайт — подожди ещё минуту и обнови страницу снова.</li>
+              </ol>
+              <div class="callout info">
+                <span class="ci" aria-hidden="true">⏳</span>
+                <div><span class="ct">Это нормально, что ничего не происходит</span>
+                <p>Бесплатному GitHub Pages нужно время, чтобы подготовить сайт: обычно 1–3 минуты, иногда до 5–10. В настройках при этом не появляется надпись «Сайт создаётся» — просто через некоторое время вверху страницы появится блок со ссылкой на твой сайт.</p></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== STEP 10 ===== -->
+          <article class="step" id="step-10" data-step="10">
+            <div class="step-head">
+              <div class="step-num" aria-hidden="true">10</div>
+              <div class="step-title-wrap">
+                <div class="step-meta">Шаг 10 <span class="time">финиш!</span></div>
+                <h2>Обнови страницу и открой ссылку на сайт</h2>
+                <p class="step-lead">Через некоторое время вверху страницы Pages появится блок с адресом сайта. Это и есть твой сайт!</p>
+              </div>
+              <label class="done-toggle"><input type="checkbox" data-done="10"><span class="box"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.4 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Шаг готов</span></label>
+            </div>
+            <div class="step-body">
+              <figure class="shot">
+                <button class="shot-btn" type="button" data-full="screenshots/step-10a-live.png" data-caption="Шаг 10. Вверху страницы Pages появился блок «Твой сайт опубликован по адресу» со ссылкой на сайт и кнопкой «Открыть сайт».">
+                  <img src="screenshots/step-10a-live.png" alt="Страница GitHub Pages после публикации: вверху под заголовком расположен блок «Твой сайт опубликован по адресу» со ссылкой https://masha.github.io/portfolio/, кнопкой «Открыть сайт» и кнопкой с тремя точками." width="1600" height="1000" loading="lazy">
+                  <span class="zoom-hint"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5 14 14M7 5v4M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Увеличить</span>
+                </button>
+                <figcaption><b>Скриншот 10.</b><span> Блок «Твой сайт опубликован по адресу» со ссылкой на сайт и кнопкой «Открыть сайт» <span class="en">(Visit site)</span>.</span></figcaption>
+              </figure>
+              <ol class="steps-list">
+                <li>Вверху страницы Pages появится блок <strong>«Твой сайт опубликован по адресу»</strong> со ссылкой. Скопируй ссылку или нажми кнопку <strong>«Открыть сайт»</strong> <span class="en">(Visit site)</span>.</li>
+                <li>Откроется новая вкладка с твоим сайтом. Поздравляем — ты опубликовал(а) сайт в интернете!</li>
+                <li>Ссылка выглядит так: <code>https://masha.github.io/portfolio/</code>. Отправь её друзьям и родителям, добавь в портфолио или в подпись.</li>
+              </ol>
+              <div class="callout tip">
+                <span class="ci" aria-hidden="true">🔄</span>
+                <div><span class="ct">Как обновить сайт потом?</span>
+                <p>Измени файлы у себя на компьютере, снова загрузи их через «Добавить файл» → «Загрузить файлы» и нажми «Зафиксировать изменения». Через 1–3 минуты сайт обновится сам. Если загрузить файл с тем же именем, GitHub заменит старую версию новой.</p></div>
+              </div>
+              <div class="finish-card">
+                <div class="finish-emoji" aria-hidden="true">🎉</div>
+                <div>
+                  <h3>Маршрут пройден — сайт в интернете!</h3>
+                  <p>Теперь у тебя есть настоящая ссылка на собственный сайт. Сохрани её и покажи друзьям. А если что-то не получилось — вернись к нужному шагу и проверь его ещё раз.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-in">
+    <div>
+      <div class="footer-brand"><span class="brand-mark" aria-hidden="true">10</span> Сайт за 10 шагов</div>
+      <p class="footer-note">Учебная инструкция по публикации сайта на GitHub Pages. Скриншоты сделаны на русском языке и показывают пример с аккаунтом <b>masha</b> и репозиторием <b>portfolio</b>; в настоящем GitHub названия кнопок могут немного отличаться.</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://docs.github.com/ru/pages" target="_blank" rel="noopener">Документация GitHub Pages</a>
+      <a href="https://github.com/KostinP/github-pages-guide" target="_blank" rel="noopener">Исходный код инструкции</a>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Увеличенный скриншот">
+  <div class="lb-inner">
+    <button class="lb-close" id="lbClose" type="button" aria-label="Закрыть">×</button>
+    <img id="lbImg" alt="">
+    <div class="lb-cap" id="lbCap"></div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span class="t-emoji" aria-hidden="true">🎉</span><span id="toastText">Маршрут пройден! Сайт в интернете!</span></div>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
